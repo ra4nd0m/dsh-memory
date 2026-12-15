@@ -1,0 +1,9 @@
+- insert:
+    - id: persistent-memory
+      name: '@local/dsh-memory'
+      config:
+        maxInjectBytes: 32768
+        searchResults: 5
+        autoExtract: true
+        autoExtractDelayMs: 12000
+        autoExtractMaxChars: 8000

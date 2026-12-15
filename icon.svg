@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="11" y="7" width="16" height="21" rx="3" fill="#7CB7FF" fill-opacity="0.38" />
+  <path d="M9 10.5C9 9.11929 10.1193 8 11.5 8H22.5C23.8807 8 25 9.11929 25 10.5V27L21 24.2L17 27L13 24.2L9 27V10.5Z" fill="url(#dsh-memory-note)" />
+  <circle cx="17" cy="14" r="2.2" fill="#FFFFFF" fill-opacity="0.96" />
+  <path d="M13.5 19.5H20.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M13.5 22.5H18.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.8" />
+  <defs>
+    <linearGradient id="dsh-memory-note" x1="10" y1="8" x2="24" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FB2EE" />
+      <stop offset="1" stop-color="#3E58D6" />
+    </linearGradient>
+  </defs>
+</svg>

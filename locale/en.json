@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Persistent memory",
+    "description": "Remembers durable facts across sessions and modes. Global memories are available in every chat, project memories follow the workspace, and the agent can search, read, and save memories."
+  }
+}
